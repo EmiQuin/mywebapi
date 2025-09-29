@@ -10,5 +10,10 @@ public class ToDoItem
 
     public DateTime Due { get; set; } = DateTime.Now;
 
-    public DateOnly DueDate => new (Due.Date);
+    public DateOnly DueDate => new(Due.Year, Due.Month, Due.Day);
+
+    public ToDoItem(string title)
+    {
+        Title = title;
+    }
 }
