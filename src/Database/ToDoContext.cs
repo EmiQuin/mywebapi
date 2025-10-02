@@ -1,8 +1,9 @@
 using Microsoft.EntityFrameworkCore;
+using mywebapi.Models;
 using System;
 using System.Collections.Generic;
 
-namespace mywebapi;
+namespace mywebapi.Database;
 
 public class ToDoContext : DbContext
 {

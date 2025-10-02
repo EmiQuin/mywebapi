@@ -1,4 +1,4 @@
-namespace mywebapi;
+namespace mywebapi.Models;
 
 public class ToDoItem
 {
